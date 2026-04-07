@@ -1,0 +1,5 @@
+clean code is:-
+  1) straighforward to read, minimal wil less repetition, less entities( class, method, object ) 
+  2) has unit test in it, has efficient try-throw-catch to make bugs hard to hide. 
+  Take you time to make code elegant and easy to read, don't rush for deadlines, on the long run making code easy to read will compound. 
+minimize read:write time ratio , the more clean the code, the more you write( productivity). 
